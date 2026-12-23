@@ -9,6 +9,6 @@ public class App {
 
     public static void main(String[] args) {
         System.out.println(getMessage());
-        System.out.println("github Webhook is integrated !");
+        System.out.println("Testing automated github webhook !");
     }
 }
